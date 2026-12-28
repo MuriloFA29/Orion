@@ -5,12 +5,14 @@ Navegador desktop leve para Windows focado em **baixo consumo de memória** e co
 ## Download
 Baixe a versão mais recente na aba **Releases** (`Windows x64`).
 
-- Executável portátil (`orion.exe`), sem instalador.
+- Executável portátil (`Orion.exe`), sem instalador.
 - **Requisito:** Windows 10/11 (64-bit).
 
 ## O que ele faz
-- **Gerenciamento inteligente de abas:** reduz o uso de RAM suspendendo abas inativas em segundo plano e restaurando a página de onde você parou ao voltar.
+- **Gerenciamento inteligente de abas:** reduz o uso de RAM suspendendo abas inativas em segundo plano (sem pausar abas com áudio) e restaurando a página de onde você parou ao voltar.
 - **Modo leitura sob demanda:** sugere um modo mais leve em páginas de texto e artigos.
+- **Recursos de uso diário:** nova aba com busca, histórico, favoritos, downloads, restauração de sessão e configurações.
+- **Múltiplos perfis:** suporte a perfis separados via `--profile`.
 - **Monitoramento de memória:** painel integrado (`about:memory`) para acompanhar o consumo por aba e suspender abas manualmente.
 - **Interface direta:** visual minimalista monocromático, sem distrações.
 
